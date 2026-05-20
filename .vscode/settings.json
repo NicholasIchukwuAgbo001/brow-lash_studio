@@ -1,0 +1,7 @@
+{
+  "typescript.tsserver.experimental.enableProjectDiagnostics": false,
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  "typescript.useWorkspaceTsdk": true,
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.defaultRulesDirectory": "node_modules/@typescript-eslint/eslint-plugin/dist/rules"
+}

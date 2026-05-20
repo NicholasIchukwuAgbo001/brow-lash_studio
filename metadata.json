@@ -1,0 +1,6 @@
+{
+  "name": "BL Brow & Lash Studio",
+  "description": "A luxury, modern, high-conversion website for a premium beauty studio specializing in eyelash extensions, brow shaping, lifts, and custom treatments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
